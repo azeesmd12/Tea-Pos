@@ -1,0 +1,5 @@
+export { BillingPage } from './Billing/BillingPage'
+export { HistoryPage } from './History/HistoryPage'
+export { ProductsPage } from './Products/ProductsPage'
+export { ReportsPage } from './Reports/ReportsPage'
+export { SettingsPage } from './Settings/SettingsPage'
